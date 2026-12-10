@@ -5,3 +5,9 @@ body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif; color: #1d2428
 .sub { margin: 4px 0 0; color: #5b6770; }
 main { padding: 12px 20px 32px; }
 .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.producto { background: #fff; border: 1px solid #e3e7ea; border-radius: 14px; padding: 16px; text-align: center; }
+.producto img { display: block; margin: 0 auto 8px; }
+.producto h2 { font-size: 16px; margin: 4px 0; }
+.cat { margin: 0; color: #5b6770; font-size: 13px; }
+.precio { margin: 8px 0 0; font-weight: 700; font-size: 18px; }
+.vacio { color: #5b6770; }
