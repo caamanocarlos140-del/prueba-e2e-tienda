@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif; color: #1d2428; background: #f7f8f9; }
+.cabecera { padding: 24px 20px 8px; }
+.cabecera h1 { margin: 0; font-size: 24px; }
+.sub { margin: 4px 0 0; color: #5b6770; }
+main { padding: 12px 20px 32px; }
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
