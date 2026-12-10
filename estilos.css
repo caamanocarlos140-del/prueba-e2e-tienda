@@ -14,3 +14,16 @@ main { padding: 12px 20px 32px; }
 .controles { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
 .controles label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5b6770; }
 .controles input, .controles select { font: inherit; padding: 8px 10px; border: 1px solid #cfd6db; border-radius: 10px; min-width: 200px; background: #fff; }
+/* TKT-0008: vista en el celular */
+@media (max-width: 600px) {
+  .cabecera { padding: 16px 14px 4px; }
+  .cabecera h1 { font-size: 20px; }
+  main { padding: 8px 14px 24px; }
+  .controles { flex-direction: column; }
+  .controles input, .controles select { min-width: 0; width: 100%; }
+  .lista { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .producto { padding: 10px; }
+  .producto img { width: 84px; height: 84px; }
+  .producto h2 { font-size: 14px; }
+  .precio { font-size: 16px; }
+}
