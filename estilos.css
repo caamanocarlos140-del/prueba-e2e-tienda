@@ -11,3 +11,6 @@ main { padding: 12px 20px 32px; }
 .cat { margin: 0; color: #5b6770; font-size: 13px; }
 .precio { margin: 8px 0 0; font-weight: 700; font-size: 18px; }
 .vacio { color: #5b6770; }
+.controles { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.controles label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5b6770; }
+.controles input, .controles select { font: inherit; padding: 8px 10px; border: 1px solid #cfd6db; border-radius: 10px; min-width: 200px; background: #fff; }

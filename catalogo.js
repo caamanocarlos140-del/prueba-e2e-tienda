@@ -23,5 +23,23 @@ function pintar(productos) {
   if (!productos.length) lista.innerHTML = '<li class="vacio">No hay productos que mostrar.</li>';
 }
 
-cargarCatalogo().then((d) => { window.catalogo = d; pintar(d.productos); })
+// TKT-0007: buscador por nombre y filtro por categoría
+const buscar = document.getElementById("buscar");
+const categoria = document.getElementById("categoria");
+const sinTildes = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+function filtrar(productos) {
+  const q = sinTildes(buscar.value.trim());
+  const c = categoria.value;
+  return productos.filter((p) => (!c || p.categoria === c) && (!q || sinTildes(p.nombre).includes(q)));
+}
+
+cargarCatalogo().then((d) => {
+  window.catalogo = d;
+  for (const c of d.categorias) categoria.append(new Option(c, c));
+  const repintar = () => pintar(filtrar(d.productos));
+  buscar.addEventListener("input", repintar);
+  categoria.addEventListener("change", repintar);
+  repintar();
+})
   .catch(() => { lista.innerHTML = '<li class="vacio">No se pudo cargar el catálogo.</li>'; });

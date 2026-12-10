@@ -12,7 +12,10 @@
     <p class="sub">Tienda Acme</p>
   </header>
   <main>
-    <section class="controles" aria-label="Buscar y filtrar"><!-- TKT-0007: buscador y filtro --></section>
+    <section class="controles" aria-label="Buscar y filtrar">
+      <label class="buscar">Buscar <input id="buscar" type="search" placeholder="Nombre del producto" autocomplete="off"></label>
+      <label class="filtro">Categoría <select id="categoria"><option value="">Todas</option></select></label>
+    </section>
     <ul id="lista" class="lista" aria-live="polite"></ul>
   </main>
   <script src="catalogo.js"></script>
