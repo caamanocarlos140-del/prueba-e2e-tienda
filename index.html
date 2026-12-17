@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · Tienda Acme</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <h1>Catálogo de productos</h1>
+    <p class="sub">Tienda Acme</p>
+  </header>
+  <main>
+    <section class="controles" aria-label="Buscar y filtrar">
+      <label class="buscar">Buscar <input id="buscar" type="search" placeholder="Nombre del producto" autocomplete="off"></label>
+      <label class="filtro">Categoría <select id="categoria"><option value="">Todas</option></select></label>
+    </section>
+    <ul id="lista" class="lista" aria-live="polite"></ul>
+  </main>
+  <script src="catalogo.js"></script>
+</body>
+</html>
